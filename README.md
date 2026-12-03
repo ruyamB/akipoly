@@ -70,7 +70,7 @@ Balls are drawn by the hosted [Arc VRF](https://arcvrf.007575.xyz/docs) (Chainli
 2. The Arc VRF answers with a proof, the coordinator verifies it on-chain, and only then calls `AkipolyRounds` back with the word. Nobody can rig the number, including the VRF operator and us.
 3. `AkipolyRounds` sets `ball = randomWord % 17` on-chain. A round can never be re-requested, so a slow answer can't be swapped for a better one.
 
-The game server holds no VRF key: it only sends the request and reads `AkipolyRounds.drawOf`. If a draw is not delivered within `VRF_DRAW_TIMEOUT_MS`, the round is voided and side bets are refunded. The game review links every ball to its Arc VRF proof page (`/requests/<requestId>`) and re-reads the result from the chain in your browser.
+The game server holds no VRF key: it only sends the request and reads `AkipolyRounds.drawOf`. If a draw is not delivered within `VRF_DRAW_TIMEOUT_MS`, the round is voided and side bets are refunded. The game review links every ball to its Arc VRF proof page (`/request/<requestId>`) and re-reads the result from the chain in your browser.
 
 ## Architecture
 
