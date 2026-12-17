@@ -50,4 +50,4 @@ export const ARC_VRF_COORDINATOR_ABI = [
 
 /** Public proof page for a request on the Arc VRF explorer. */
 export const vrfProofUrl = (explorerUrl: string, requestId: string | bigint) =>
-  `${explorerUrl.replace(/\/$/, '')}/requests/${requestId}`;
+  `${explorerUrl.replace(/\/$/, '')}/request/${requestId}`;

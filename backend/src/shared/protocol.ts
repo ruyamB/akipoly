@@ -116,7 +116,7 @@ export interface VrfContracts {
   rounds: string;
   /** Hosted Arc VRF coordinator that verifies the proof on-chain. */
   coordinator: string;
-  /** Arc VRF explorer; a request's proof page is `${vrfExplorer}/requests/<requestId>`. */
+  /** Arc VRF explorer; a request's proof page is `${vrfExplorer}/request/<requestId>`. */
   vrfExplorer: string | null;
 }
 export type RoundOutcome = 'higher' | 'lower' | 'push' | 'void' | 'opening';

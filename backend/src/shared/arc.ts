@@ -31,7 +31,7 @@ export interface ArcVrfConfig {
   coordinator: `0x${string}`;
   /** Pass in every request. */
   keyHash: `0x${string}`;
-  /** Public proof pages live at `${explorerUrl}/requests/<requestId>`. */
+  /** Public proof pages live at `${explorerUrl}/request/<requestId>`. */
   explorerUrl: string;
 }
 
@@ -47,7 +47,7 @@ export const ARC_NETWORKS: Record<ArcNetwork, ArcNetworkConfig> = {
     vrf: {
       coordinator: '0xe852aab2d5c609b89ea2b39e1451608d8649827a',
       keyHash: '0xcf39e27191d1d13c8fec1a175eda831392ef974fe21a5a0a0680c3a22c6deb88',
-      explorerUrl: 'https://arcvrf.007575.xyz',
+      explorerUrl: 'https://explorer.arcvrf.007575.xyz',
     },
   },
   mainnet: {
